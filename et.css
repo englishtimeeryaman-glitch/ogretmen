@@ -1,0 +1,5 @@
+#et-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+#et-nav .et-back{font-weight:700;font-size:13px;color:#1d1d1b;text-decoration:none;border:2px solid #1d1d1b;border-radius:999px;padding:4px 12px;background:#fff}
+#et-pill{font-size:11.5px;font-weight:700;border-radius:999px;padding:4px 10px;background:#1d1d1b;color:#fff200;cursor:pointer;white-space:nowrap}
+#et-pill[data-s="wait"],#et-pill[data-s="pin"]{background:#fff;color:#1d1d1b;border:2px dashed #1d1d1b}
+#et-pill[data-s="local"]{background:transparent;color:#1d1d1b;border:2px solid #1d1d1b}
